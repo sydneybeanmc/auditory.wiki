@@ -2,7 +2,7 @@ Auditory now uses a completely data-driven system for adding new block sound gro
 
 ## Template Datapack Download
 
-(Come back soon!)
+[Template Datapack](https://github.com/Sydokiddo/auditory/tree/fabric-1.19.2/src/main/resources/template_datapack)
 
 ## Built-In Tags
 
